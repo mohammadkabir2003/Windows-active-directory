@@ -98,7 +98,6 @@ This hands-on project helped me:
 
 If you'd like to collaborate, ask questions, or view other related projects, feel free to connect:
 
-- 💼 [LinkedIn](https://linkedin.com/in/YOURPROFILE)
-- 💻 [GitHub](https://github.com/YOURUSERNAME)
-- 📹 [YouTube Channel](https://youtube.com/@YOURCHANNEL)
+- 💼 [LinkedIn](https://www.linkedin.com/in/mohammad-kabir-196a5020a/)
+- 📹 [YouTube Channel](https://www.youtube.com/channel/UCojnl-zwgWcULpL4uhmuEsA)
 
